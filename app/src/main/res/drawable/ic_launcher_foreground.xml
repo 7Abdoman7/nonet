@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Wi-Fi arcs -->
+    <path
+        android:pathData="M45.5,61.5 A12,12 0 0 1 62.5,61.5 M38.4,54.4 A22,22 0 0 1 69.6,54.4 M31.4,47.4 A32,32 0 0 1 76.6,47.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+    <!-- Wi-Fi dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,67.5 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Slash: dark gap then red line -->
+    <path
+        android:pathData="M34,36 L74,76"
+        android:strokeColor="#1B2540"
+        android:strokeWidth="11"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M34,36 L74,76"
+        android:strokeColor="#FF4D4F"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,49 @@
+# NoNet
+
+Cut the internet of individual Android apps (Wi-Fi **and** mobile data) with one toggle. No root needed.
+
+- Lists every app on your phone with a toggle next to it
+- Search bar to find apps fast
+- **Blocked** tab to review and unblock apps
+- Remembers your choices, re-applies after reboot
+- No internet permission, no ads, no tracking, no accounts
+
+## How it works
+
+Android has no root-free API to block a single app. NoNet starts a local VPN that **only** the apps you pick are routed into, and drops every packet they send. All other apps bypass it. Nothing ever leaves your phone.
+
+## Install
+
+1. Download `NoNet.apk` from the [Releases](../../releases) page.
+2. Open it. Android asks to allow installs from your browser/file manager: allow it.
+3. If Play Protect warns about an unknown app, tap **More details → Install anyway**. This is normal for apps not from the Play Store.
+4. Optional: check the download matches the SHA-256 listed in the release notes (`sha256sum NoNet.apk`).
+
+### Permissions
+
+| Permission | Why |
+|---|---|
+| VPN (system dialog on first toggle) | Required to block traffic per app |
+| See installed apps | To list apps |
+| Run after boot | To re-apply blocking after a restart |
+| Notifications (Android 13+) | Optional |
+
+## Limitations
+
+- Blocked apps still see "connected" and just time out. Only root can fake "no network".
+- A VPN key icon shows in the status bar while blocking.
+- Android allows one VPN at a time, so NoNet can't run alongside another VPN app.
+- Only apps with a launcher icon are listed.
+- Some phones (Tecno/Infinix HiOS, Xiaomi, etc.) kill background apps: set NoNet's battery to "No restrictions".
+
+## Build
+
+```bash
+./gradlew assembleDebug
+```
+
+For a release build, create your own keystore and a `keystore.properties` (see `app/build.gradle.kts`).
+
+## Privacy
+
+See [PRIVACY.md](PRIVACY.md). License: [MIT](LICENSE).

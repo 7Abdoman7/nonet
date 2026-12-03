@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NoNet</string>
+    <string name="tab_all">All apps</string>
+    <string name="tab_blocked">Blocked</string>
+    <string name="search_hint">Search apps</string>
+    <string name="app_title">NoNet</string>
+    <string name="status_none">No apps blocked. Turn a switch on to cut that app\'s internet (Wi-Fi + mobile data).</string>
+    <string name="status_count">%d app(s) blocked from Wi-Fi and mobile data</string>
+    <string name="vpn_denied">VPN permission is required to block apps. Toggle again and tap OK.</string>
+</resources>
