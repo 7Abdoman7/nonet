@@ -1,0 +1,16 @@
+NoNet cuts the internet access of the apps you choose, on both Wi-Fi and mobile data, with a single toggle. No root needed.
+
+<b>Features</b>
+• Lists every app on your phone with a toggle next to its name
+• Search bar to find apps fast
+• "Blocked" tab to review and unblock apps
+• Remembers your choices and re-applies them after a reboot
+• No internet permission, no ads, no trackers, no accounts
+
+<b>How it works</b>
+Android has no root-free way to block one app. NoNet starts a local VPN that only the apps you pick are routed into, and drops every packet they send. All other apps bypass it. Nothing ever leaves your phone.
+
+<b>Limitations</b>
+• Blocked apps still see "connected" and simply time out
+• A VPN key icon shows while blocking is on
+• Only one VPN can be active at a time, so NoNet cannot run next to another VPN app

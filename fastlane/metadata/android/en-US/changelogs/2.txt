@@ -1,0 +1,1 @@
+Added search, Blocked tab, loading spinner and new icon.
