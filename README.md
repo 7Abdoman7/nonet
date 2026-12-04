@@ -8,6 +8,13 @@ Cut the internet of individual Android apps (Wi-Fi **and** mobile data) with one
 - Remembers your choices, re-applies after reboot
 - No internet permission, no ads, no tracking, no accounts
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshot-all-apps.png" width="260" alt="All apps tab with 8 Ball Pool blocked">
+  <img src="docs/screenshot-blocked.png" width="260" alt="Blocked tab">
+</p>
+
 ## How it works
 
 Android has no root-free API to block a single app. NoNet starts a local VPN that **only** the apps you pick are routed into, and drops every packet they send. All other apps bypass it. Nothing ever leaves your phone.
