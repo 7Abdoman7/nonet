@@ -14,10 +14,23 @@ Android has no root-free API to block a single app. NoNet starts a local VPN tha
 
 ## Install
 
+### Option A: Obtainium (automatic updates, recommended)
+
+1. Install [Obtainium](https://github.com/ImranR98/Obtainium/releases) (free, open source).
+2. In Obtainium tap **Add App** and paste:
+   ```
+   https://github.com/7Abdoman7/nonet
+   ```
+3. Tap **Add**, then **Install**. Obtainium tells you whenever a new release is out and updates NoNet for you.
+
+### Option B: Manual download
+
 1. Download `NoNet.apk` from the [Releases](../../releases) page.
 2. Open it. Android asks to allow installs from your browser/file manager: allow it.
 3. If Play Protect warns about an unknown app, tap **More details → Install anyway**. This is normal for apps not from the Play Store.
 4. Optional: check the download matches the SHA-256 listed in the release notes (`sha256sum NoNet.apk`).
+
+> **Note:** NoNet's code was written with AI assistance (Claude). The source is fully open (MIT) for anyone to review.
 
 ### Permissions
 
